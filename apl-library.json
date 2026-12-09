@@ -1,20 +1,20 @@
 {
-  "name": "meerkat_monitor",
-  "package": "meerkat-monitor",
-  "version": "1.0.0",
-  "title": "مكتبة meerkat_monitor — مكتبة meerkat_monitor للغة APL للغة APL",
-  "description": "مكتبة meerkat_monitor للغة APL. كلمات عربية للغة APL تلف حزمة meerkat_monitor.",
-  "entry": "meerkat_monitor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "meerkat-monitor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "meerkat_monitor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-meerkat_monitor"
+ "name": "meerkat_monitor",
+ "package": "meerkat-monitor",
+ "version": "1.0.0",
+ "title": "مكتبة meerkat_monitor للغة APL",
+ "description": "مكتبة meerkat_monitor للغة APL. كلمات عربية للغة APL تلف حزمة meerkat_monitor.",
+ "entry": "meerkat_monitor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "meerkat-monitor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "meerkat_monitor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-meerkat_monitor"
 }
